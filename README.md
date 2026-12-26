@@ -1,38 +1,48 @@
 # Ahmed Saeed
 
-**BBA student at UIMS · Urdu Emotional & Attitude Status video creator**
+BBA student at Pir Mehr Ali Shah Arid Agriculture University Rawalpindi (PMAS-AAUR), Pakistan, exploring the intersection of business and technology.
 
-## About me
+## About Me
 
-- 🎓 BBA student at the University Institute of Management Sciences (UIMS), PMAS Arid Agriculture University, Rawalpindi — 3rd semester
-- 🎬 I create Urdu Emotional & Attitude Status videos — a new reel every day
-- 📍 Islamabad, Pakistan
-- 🌐 https://ahmed-saeed.pages.dev
+I am a third-semester BBA student developing practical technical skills through real projects. My interests include:
 
-## Currently building
+- AI-assisted development
+- Web technologies
+- Data analytics
+- Business and technology
+- Practical problem-solving
+- Learning through projects
 
-- My personal brand and website — Urdu emotional, attitude, motivation and CapCut status videos, all in one place.
+## Current Focus
 
-## Selected projects
+- Building and improving web pages with HTML and CSS
+- Using Git and GitHub for version control and project documentation
+- Analysing business data with Microsoft Excel
+- Developing responsible AI-assisted development workflows
 
-- **[ahmed-saeed.pages.dev](https://ahmed-saeed.pages.dev)** — my personal website: home, about, reels and contact. Built with plain HTML & CSS and hosted on Cloudflare Pages.
+## Tools and Technologies
 
-## Tools I use
+**Development and workflow:** HTML, CSS, Git, GitHub, Visual Studio Code, GitHub Desktop, GitHub CLI, Terminal
 
-- CapCut — short-form video editing
-- HTML & CSS — my website
+**Business and productivity:** Microsoft Excel (advanced), Microsoft Word, Microsoft PowerPoint, Google Workspace
 
-## Find me
+**AI-assisted tools:** ChatGPT, Claude, Claude Code, Grok, Muse AI
 
-- 🌐 Website: https://ahmed-saeed.pages.dev
-- ▶️ YouTube: https://www.youtube.com/@ahmedsaeedofficial01
-- 🎵 TikTok: https://www.tiktok.com/@ahmedsaeedofficial01
-- 📸 Instagram: https://www.instagram.com/ahmedsaeedofficial01
-- 👍 Facebook: https://www.facebook.com/profile.php?id=61597224359215
-- 🧵 Threads: https://www.threads.com/@ahmedsaeedofficial01
-- 𝕏 X: https://x.com/ahmedsaeed_01
-- 📌 Pinterest: https://www.pinterest.com/ahmedsaeedofficial01
+**Design tools:** Adobe Photoshop, Canva, CapCut
 
-## Contact
+## Currently Learning
 
-📧 officalahmedsaeed@gmail.com
+- Python
+- JavaScript
+- SQL
+- Data analysis workflows
+- Better software development practices
+
+## Featured Projects
+
+Projects will be featured here as they are created, documented, and tested. Planned projects include a personal website repository, an Excel sales dashboard, a Python data cleaning tool, and a JavaScript business calculator.
+
+## Connect
+
+- GitHub: [github.com/ahmedsaeedofficial01](https://github.com/ahmedsaeedofficial01)
+- LinkedIn: [linkedin.com/in/ahmedsaeedofficial01](https://www.linkedin.com/in/ahmedsaeedofficial01)
