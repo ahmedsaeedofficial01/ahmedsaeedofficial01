@@ -69,5 +69,6 @@ The synchronised source of my Cloudflare Pages portfolio: education, leadership,
 - Professional portfolio: [ahmed-saeed-portfolio.pages.dev](https://ahmed-saeed-portfolio.pages.dev)
 - LinkedIn: [linkedin.com/in/ahmedsaeedofficial01](https://www.linkedin.com/in/ahmedsaeedofficial01)
 - GitHub: [github.com/ahmedsaeedofficial01](https://github.com/ahmedsaeedofficial01)
+- Personal website: [ahmed-saeed.pages.dev](https://ahmed-saeed.pages.dev)
 
 The best way to reach me professionally is through LinkedIn or my portfolio website.
