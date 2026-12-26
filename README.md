@@ -1,3 +1,5 @@
+![Ahmed Saeed — Business Administration, Student Leadership, Continuous Learning](assets/banner.jpg)
+
 # Ahmed Saeed
 
 BBA student at Pir Mehr Ali Shah Arid Agriculture University Rawalpindi (PMAS-AAUR), Pakistan, exploring the intersection of business and technology.
