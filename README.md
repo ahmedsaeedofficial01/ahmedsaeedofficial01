@@ -22,7 +22,7 @@ I am a third-semester BBA student developing practical technical skills through 
 
 ## Tools and Technologies
 
-**Development and workflow:** HTML, CSS, Git, GitHub, Visual Studio Code, GitHub Desktop, GitHub CLI, Terminal
+**Development and workflow:** HTML, CSS, Python (beginner, project-based), Git, GitHub, Visual Studio Code, GitHub Desktop, GitHub CLI, Terminal
 
 **Business and productivity:** Microsoft Excel (advanced), Microsoft Word, Microsoft PowerPoint, Google Workspace
 
@@ -32,7 +32,6 @@ I am a third-semester BBA student developing practical technical skills through 
 
 ## Currently Learning
 
-- Python
 - JavaScript
 - SQL
 - Data analysis workflows
@@ -44,7 +43,9 @@ I am a third-semester BBA student developing practical technical skills through 
 
 **[Excel Sales Dashboard](https://github.com/ahmedsaeedofficial01/excel-sales-dashboard)** — a business dashboard built with clearly labelled fictional sample data, live KPI formulas, monthly, regional and product analysis, charts and evidence-based insights.
 
-Planned projects include a Python data cleaning tool and a JavaScript business calculator. They will be featured here as they are created, documented, and tested.
+**[Python Data Cleaning Tool](https://github.com/ahmedsaeedofficial01/python-data-cleaning-tool)** — a beginner-friendly, commented Python CLI that cleans CSV and Excel datasets, reports missing values and duplicates, standardizes columns, dates and numbers, and exports cleaned data. Includes sample data and unit tests.
+
+Planned projects include a JavaScript business calculator. It will be featured here as it is created, documented, and tested.
 
 ## Connect
 
