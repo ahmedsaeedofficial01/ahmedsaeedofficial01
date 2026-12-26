@@ -57,7 +57,7 @@ Seven business calculators (profit and loss, margin, revenue, total cost, percen
 
 ### Also: [Professional Portfolio Website](https://github.com/ahmedsaeedofficial01/portfolio-website) · [Live site](https://ahmed-saeed-portfolio.pages.dev)
 
-The synchronized source of my Cloudflare Pages portfolio: education, leadership, skills at their true level, project case studies with genuine evidence, and a downloadable one-page CV.
+The synchronised source of my Cloudflare Pages portfolio: education, leadership, skills, project case studies, and a downloadable one-page CV.
 
 ## Connect
 
