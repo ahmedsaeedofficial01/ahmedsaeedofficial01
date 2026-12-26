@@ -27,9 +27,11 @@ Alongside my studies, I serve as volunteer Chief Proctor of the UIMS Boys Team w
 - HTML and CSS — used to build and deploy my portfolio website and calculator app
 - Python (beginner, project-based) — command-line data cleaning with automated tests
 - JavaScript (beginner, project-based) — browser calculators with automated tests
+- SQL (beginner, project-based) — SQLite joins, GROUP BY aggregation, CTEs, window functions, CASE and subqueries, with automated tests
 - Git, GitHub, Visual Studio Code, GitHub Desktop, GitHub CLI, and Terminal
 
 **Design and content tools**
+
 
 - Adobe Photoshop, Canva, CapCut
 
@@ -37,15 +39,14 @@ AI tools support my research, productivity, and development workflow. They are t
 
 ## Currently learning
 
-- SQL
-- Data analysis workflows
+- Deeper data analytics workflows
 - Better software development practices
 
 ## Featured projects
 
 ### 1. [Excel Sales Dashboard](https://github.com/ahmedsaeedofficial01/excel-sales-dashboard)
 
-A formula-driven Excel dashboard analysing 1,316 fictional orders: six live KPI cards (revenue PKR 38,483,254, profit PKR 14,774,221, 38.4% margin on synthetic data), an interactive Focus Region selector, charts, SUMIFS/COUNTIFS analysis tables, and business insights. The dataset is fictional and clearly labelled.
+A formula-driven Excel dashboard analysing 1,316 fictional orders: six live KPI cards (revenue PKR 38,483,254, profit PKR 14,774,221, 38.4% margin on synthetic data), an interactive Focus Region selector, charts, SUMIFS/COUNTIFS analysis tables and genuine native PivotTables (Region x Category and Channel, with a refreshable pivot cache), and business insights. The dataset is fictional and clearly labelled.
 
 ### 2. [Python Data Cleaning Tool](https://github.com/ahmedsaeedofficial01/python-data-cleaning-tool)
 
@@ -55,7 +56,11 @@ A beginner-friendly command-line tool that cleans messy CSV and Excel files — 
 
 Seven business calculators (profit and loss, margin, revenue, total cost, percentage, discount, and break-even) in plain HTML, CSS, and JavaScript, each showing its formula and a worked example, with 21 passing automated tests.
 
-### Also: [Professional Portfolio Website](https://github.com/ahmedsaeedofficial01/portfolio-website) · [Live site](https://ahmed-saeed-portfolio.pages.dev)
+### 4. [SQL Sales Analysis](https://github.com/ahmedsaeedofficial01/sql-sales-analysis)
+
+A beginner SQL analysis of a fictional retail sales database (PKR) in SQLite — joins, GROUP BY aggregation, CTEs, window functions, CASE and subqueries, with 17 automated tests.
+
+### 5. [Professional Portfolio Website](https://github.com/ahmedsaeedofficial01/portfolio-website) · [Live site](https://ahmed-saeed-portfolio.pages.dev)
 
 The synchronised source of my Cloudflare Pages portfolio: education, leadership, skills, project case studies, and a downloadable one-page CV.
 
