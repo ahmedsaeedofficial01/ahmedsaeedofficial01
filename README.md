@@ -40,9 +40,12 @@ I am a third-semester BBA student developing practical technical skills through 
 
 ## Featured Projects
 
-Projects will be featured here as they are created, documented, and tested. Planned projects include a personal website repository, an Excel sales dashboard, a Python data cleaning tool, and a JavaScript business calculator.
+**[Professional Portfolio Website](https://github.com/ahmedsaeedofficial01/portfolio-website)** — a responsive HTML and CSS portfolio presenting my business background, verified skills, learning goals and project roadmap.
+
+Planned projects include an Excel sales dashboard, a Python data cleaning tool, and a JavaScript business calculator. They will be featured here as they are created, documented, and tested.
 
 ## Connect
 
 - GitHub: [github.com/ahmedsaeedofficial01](https://github.com/ahmedsaeedofficial01)
 - LinkedIn: [linkedin.com/in/ahmedsaeedofficial01](https://www.linkedin.com/in/ahmedsaeedofficial01)
+- Personal website: [ahmed-saeed.pages.dev](https://ahmed-saeed.pages.dev)
