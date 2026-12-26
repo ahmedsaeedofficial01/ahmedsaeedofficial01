@@ -22,7 +22,7 @@ I am a third-semester BBA student developing practical technical skills through 
 
 ## Tools and Technologies
 
-**Development and workflow:** HTML, CSS, Python (beginner, project-based), Git, GitHub, Visual Studio Code, GitHub Desktop, GitHub CLI, Terminal
+**Development and workflow:** HTML, CSS, Python (beginner, project-based), JavaScript (beginner, project-based), Git, GitHub, Visual Studio Code, GitHub Desktop, GitHub CLI, Terminal
 
 **Business and productivity:** Microsoft Excel (advanced), Microsoft Word, Microsoft PowerPoint, Google Workspace
 
@@ -32,7 +32,6 @@ I am a third-semester BBA student developing practical technical skills through 
 
 ## Currently Learning
 
-- JavaScript
 - SQL
 - Data analysis workflows
 - Better software development practices
@@ -45,7 +44,9 @@ I am a third-semester BBA student developing practical technical skills through 
 
 **[Python Data Cleaning Tool](https://github.com/ahmedsaeedofficial01/python-data-cleaning-tool)** — a beginner-friendly, commented Python CLI that cleans CSV and Excel datasets, reports missing values and duplicates, standardizes columns, dates and numbers, and exports cleaned data. Includes sample data and unit tests.
 
-Planned projects include a JavaScript business calculator. It will be featured here as it is created, documented, and tested.
+**[JavaScript Business Calculator](https://github.com/ahmedsaeedofficial01/javascript-business-calculator)** — profit, margin, revenue, cost, percentage, discount and break-even calculators in plain HTML, CSS and JavaScript, with formulas explained, validation and unit tests. Live at [ahmedsaeedofficial01.github.io/javascript-business-calculator](https://ahmedsaeedofficial01.github.io/javascript-business-calculator/).
+
+Next, I am learning SQL and deeper data analysis and software development practices through further practical projects.
 
 ## Connect
 
