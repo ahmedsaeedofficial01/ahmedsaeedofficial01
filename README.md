@@ -4,7 +4,7 @@
 
 **BBA Student | Business Analytics | Advanced Excel | Digital Technologies**
 
-I am a third-semester BBA student at Pir Mehr Ali Shah Arid Agriculture University Rawalpindi (PMAS-AAUR), based in Islamabad, Pakistan, with expected graduation in 2029. I am developing practical capabilities through business analysis, data cleaning, Excel dashboards, web development, leadership, and technology — and documenting each project in the open.
+I am a BBA student at Pir Mehr Ali Shah Arid Agriculture University Rawalpindi (PMAS-AAUR), based in Islamabad, Pakistan, with expected graduation in 2029. I am developing practical capabilities through business analysis, data cleaning, Excel dashboards, web development, leadership, and technology — and documenting each project in the open.
 
 Alongside my studies, I serve as volunteer Chief Proctor of the UIMS Boys Team with the Arid Proctors Forum, coordinating department proctors, event requirements, team availability, and communication with coordinators and administration.
 
