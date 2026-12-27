@@ -10,7 +10,7 @@ I build practical business-analytics projects — Excel dashboards, SQL analysis
 
 **Quick navigation:** [Skills](#skills) · [Featured Projects](#featured-projects) · [Leadership](#leadership-and-interests) · [Connect](#connect)
 
-**Links:** [Portfolio](https://ahmed-saeed-portfolio.pages.dev) · [CV (PDF)](https://ahmed-saeed-portfolio.pages.dev/assets/Ahmed-Saeed-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/ahmedsaeedofficial01) · [Personal website](https://techbizdecode.pages.dev)
+**Links:** [Portfolio](https://ahmed-saeed-portfolio.pages.dev) · [CV (PDF)](https://ahmed-saeed-portfolio.pages.dev/assets/Ahmed-Saeed-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/ahmedsaeedofficial01) · [BizTech Decode HQ](https://techbizdecode.pages.dev)
 
 ## Skills
 
