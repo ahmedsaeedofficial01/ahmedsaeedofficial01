@@ -67,5 +67,6 @@ Volunteer Chief Proctor of the UIMS Boys Team with the Arid Proctors Forum, coor
 - LinkedIn: [linkedin.com/in/ahmedsaeedofficial01](https://www.linkedin.com/in/ahmedsaeedofficial01)
 - GitHub: [github.com/ahmedsaeedofficial01](https://github.com/ahmedsaeedofficial01)
 - Personal website: [ahmed-saeed.pages.dev](https://ahmed-saeed.pages.dev)
+- Email: [ahmedsaeedofficial@outlook.com](mailto:ahmedsaeedofficial@outlook.com)
 
 The best way to reach me professionally is through LinkedIn or my portfolio website.
